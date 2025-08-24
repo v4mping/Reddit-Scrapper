@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reddit Trend Market (MVP)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Tailwind CDN for speed in MVP -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+  <header class="max-w-5xl mx-auto p-6">
+    <h1 class="text-3xl font-bold">Reddit Trend Market</h1>
+    <p class="text-slate-400 mt-1">Live view of trending Reddit posts (MVP)</p>
+
+    <div class="mt-4 flex flex-wrap items-center gap-3">
+      <button id="refreshBtn" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500">
+        Refresh
+      </button>
+
+      <label class="text-sm text-slate-300">
+        Sort by:
+        <select id="sortSelect" class="ml-2 bg-slate-800 rounded p-1">
+          <option value="ups">Upvotes (desc)</option>
+          <option value="time">Newest first</option>
+        </select>
+      </label>
+
+      <span id="lastUpdated" class="text-xs text-slate-400"></span>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto p-6">
+    <div id="list" class="grid gap-3"></div>
+  </main>
+</body>
+</html>
