@@ -11,6 +11,15 @@ A full-stack web app that tracks trending Reddit posts and simulates a **fake in
 
 ---
 
+## Screenshots
+### Frontend
+<img width="1316" height="830" alt="Image" src="https://github.com/user-attachments/assets/689209b3-787a-4b36-b220-5135f63722c9" />
+
+### Server Running
+<img width="760" height="963" alt="Image" src="https://github.com/user-attachments/assets/00505713-ca48-4f92-abb7-e71e0395ae11" />
+
+---
+
 ## 🛠️ Tech Stack  
 - **Backend**: Node.js, Express.js, SQLite3  
 - **Scheduler**: `node-cron` (fetches Reddit data every 5 minutes)  
